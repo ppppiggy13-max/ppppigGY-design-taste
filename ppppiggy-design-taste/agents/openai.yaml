@@ -1,0 +1,4 @@
+interface:
+  display_name: "ppppigGY-design-taste"
+  short_description: "优化中文网页排版、按钮材质与视觉层级，减少界面模板感"
+  default_prompt: "请用 $ppppiggy-design-taste 优化这个页面，保留已有品牌和交互。"
